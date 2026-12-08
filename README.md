@@ -8,8 +8,6 @@ O sistema inicia com 10 livros, dos quais um já está emprestado, e comporta at
 
 ## Integrantes e contribuições
 
-A divisão técnica abaixo foi sugerida com base no código em Portugol e deve ser confirmada pela equipe.
-
 **Rômero Cesar** — Menu principal e integração das opções do programa, incluindo a repetição do menu, o tratamento de opções numéricas inválidas e o encerramento do sistema. O histórico do GitHub registra a publicação do código e atualizações do README por Rômero.
 
 **Sara Nascimento** — Organização dos vetores de títulos, autores e situação dos livros, além do cadastro e da listagem do acervo, com limite de 15 registros.
